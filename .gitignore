@@ -1,0 +1,9 @@
+*.pem
+!publisher-public.pem
+*.pfx
+*.p12
+*.key
+*.secret
+*.zip
+*.exe
+*.dll
